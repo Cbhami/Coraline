@@ -8,7 +8,7 @@
 # 
 # San Antonio, TX 
 # 
-# cbhami02@louisville.edu
+# [email removed]
 # 
 # www.linkedin.com/in/hamiltoncole/
 # 
