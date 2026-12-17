@@ -4,17 +4,12 @@ import preprocessor as p #Note: if no options are set ALL will be used in cleani
 from pdb import set_trace
 
 
-APIK = 'F9Ke5EmViAHKPWFAvxNw5WEjr'
-APISK = 'pqoItDgEXYUji6SnSmAAaLeTQuIHH0VVCUyDZaUUdhJpgkkmUS'
-ACCTO = '2777419660-hIblVunw1TwIbGqiNE9HWcogMx3OaxTtRe0YxJN'
-ACCTOS = 'nB1BvZou1sC6v4ElFYrFrUrRxMtvmLWvaXjrb9S82ajX8'
-GeoCK = 'Xjd7GQpnGFWaslP9o9KTVecDi6KmlSq7'
+APIK = os.environ.get('APIK')  # set in your environment; never commit keys
+APISK = os.environ.get('APISK')  # set in your environment; never commit keys
+ACCTO = os.environ.get('ACCTO')  # set in your environment; never commit keys
+ACCTOS = os.environ.get('ACCTOS')  # set in your environment; never commit keys
+GeoCK = os.environ.get('GeoCK')  # set in your environment; never commit keys
 
-os.environ['APIK']=APIK
-os.environ['APISK']=APISK
-os.environ['ACCTO']=ACCTO
-os.environ['ACCTOS']=ACCTOS
-os.environ['GeoCK']=GeoCK
 
 def prepsubject(subject,quantity):
     auth = tweepy.OAuthHandler(APIK,
